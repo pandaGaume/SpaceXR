@@ -16,7 +16,7 @@
     },
     "devDependencies": {
         "copyfiles": "^2.4.1",
-        "glob": "^10.5.0",
+        "glob": "^15.0.3",
         "path": "^0.12.7"
     },
     "bin": {
